@@ -1,0 +1,7 @@
+# Replace only after choosing the real domain. Run Caddy on the host.
+# Keep the Node service on 127.0.0.1:8936.
+shop.example.com {
+    reverse_proxy 127.0.0.1:8936
+    header Strict-Transport-Security "max-age=31536000"
+    # Do not enable access logging of URLs with tokens or email addresses.
+}

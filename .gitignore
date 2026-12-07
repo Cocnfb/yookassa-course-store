@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+data/
+coverage/
+node_modules/
+*.tar.gz

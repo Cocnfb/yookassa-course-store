@@ -1,0 +1,17 @@
+**
+!nfb-commerce/
+!nfb-commerce/package.json
+!nfb-commerce/src/**
+!nfb-commerce/scripts/**
+!nfb-site/
+!nfb-site/dist/**
+!nfb-site/members/**
+!deliverables/
+!deliverables/nfb-learning-products-20261112/
+!deliverables/nfb-learning-products-20261112/catalog.json
+!deliverables/nfb-learning-products-20261112/output/
+!deliverables/nfb-learning-products-20261112/output/cocnfb-learning-repository.zip
+**/.env
+**/.git
+**/node_modules
+**/tmp
